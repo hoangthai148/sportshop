@@ -1,0 +1,5 @@
+# uploads/.htaccess
+Options -Indexes
+<FilesMatch "\.(php|phtml|phps)$">
+  Require all denied
+</FilesMatch>
